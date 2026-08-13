@@ -1,1 +1,3 @@
 Data/
+.venv/
+.venv_backup/

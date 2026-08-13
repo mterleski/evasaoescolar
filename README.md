@@ -8,6 +8,11 @@ Este projeto utiliza técnicas de **Ciência de Dados e Machine Learning** para 
 
 A solução foi construída a partir de dados públicos do governo federal e tem como objetivo transformar grandes volumes de informações educacionais em indicadores capazes de apoiar a tomada de decisão.
 
+## 🚀 Aplicação
+
+Acesse a aplicação desenvolvida em Streamlit:
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ml-educational-risk.streamlit.app/)
 ---
 
 ## 📌 Contexto do Problema
